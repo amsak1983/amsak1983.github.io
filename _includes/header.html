@@ -10,9 +10,18 @@
 .app-header .title { font-family: "Source Serif 4", ui-serif, Georgia, Cambria, Times, serif; font-size: 1.5rem; font-weight: 700; color: #1f2328; text-decoration: none; }
 .app-header .tagline { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; margin: 0; color: #6b7280; font-size: .95rem; text-align: center; max-width: 70ch; }
 .app-header nav { margin-top: .25rem; display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; }
-.app-header nav a { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; text-decoration: none; color: #1f2328; border: 1px solid #e5e7eb; padding: .5rem .75rem; border-radius: 10px; font-weight: 600; }
+.app-header nav a { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; text-decoration: none; color: #1f2328; border: 1px solid #e5e7eb; padding: .55rem .85rem; border-radius: 10px; font-weight: 600; line-height: 1; }
 .app-header nav a:hover { background: #f3f4f6; }
-@media (max-width: 720px) { .app-header .inner { padding: 1rem; } .app-header .logo { height: 44px; } }
+
+/* Mobile improvements */
+@media (max-width: 640px) {
+  .app-header .inner { padding: .875rem .75rem; gap: .5rem; }
+  .app-header .logo { height: 44px; }
+  .app-header .title { font-size: 1.25rem; }
+  .app-header .tagline { font-size: .9rem; }
+  .app-header nav { width: 100%; gap: .5rem; }
+  .app-header nav a { display: block; width: 100%; text-align: center; padding: .7rem 1rem; font-size: 1rem; border-radius: 12px; }
+}
 </style>
 
 <header class="app-header" role="banner">

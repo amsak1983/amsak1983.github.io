@@ -150,6 +150,21 @@ main.page-content { padding-top: 0; }
   .container { padding: 2rem 1rem 3rem; }
   .hero h1 { font-size: 2rem; }
 }
+
+/* Mobile-first refinements */
+@media (max-width: 640px) {
+  .container { padding: 1.5rem .9rem 2.25rem; }
+  .section { padding: 1.1rem .9rem; }
+  .hero h1 { font-size: 1.75rem; line-height: 1.25; }
+  .lede { font-size: 1rem; }
+  .actions { gap: .6rem; }
+  .actions .btn { width: 100%; height: 2.75rem; font-size: 1rem; }
+  .cards { grid-template-columns: 1fr; gap: .6rem; }
+  .tags { gap: .4rem; }
+  .tag { font-size: .95rem; padding: .45rem .65rem; }
+  .code-block { overflow-x: auto; }
+  pre, code { white-space: pre-wrap; word-break: break-word; }
+}
 </style>
 
 <div class="container">
